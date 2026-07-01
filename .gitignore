@@ -1,0 +1,52 @@
+# ============================
+# rhtop-server (Rust)
+# ============================
+rhtop-server/target/
+rhtop-server/**/*.rs.bk
+rhtop-server/Cargo.lock
+*.pdb
+
+# ============================
+# Frontend (React + Vite + TS)
+# ============================
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/*.local
+
+# Logs do npm/pnpm/yarn
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# ============================
+# Variáveis de ambiente
+# ============================
+.env
+.env.local
+.env.*.local
+rhtop-server/.env
+frontend/.env
+
+# ============================
+# Editores / IDEs
+# ============================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# ============================
+# Sistema operacional
+# ============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================
+# Diversos
+# ============================
+*.log
