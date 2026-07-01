@@ -7,19 +7,19 @@ rhtop-server/Cargo.lock
 *.pdb
 
 # ============================
-# Frontend (React + Vite + TS)
+# rhtop-web (React + Vite + TS)
 # ============================
-frontend/node_modules/
-frontend/dist/
-frontend/dist-ssr/
-frontend/.vite/
-frontend/*.local
+rhtop-web/node_modules/
+rhtop-web/dist/
+rhtop-web/dist-ssr/
+rhtop-web/.vite/
+rhtop-web/*.local
 
 # Logs do npm/pnpm/yarn
-frontend/npm-debug.log*
-frontend/yarn-debug.log*
-frontend/yarn-error.log*
-frontend/pnpm-debug.log*
+rhtop-web/npm-debug.log*
+rhtop-web/yarn-debug.log*
+rhtop-web/yarn-error.log*
+rhtop-web/pnpm-debug.log*
 
 # ============================
 # Variáveis de ambiente
@@ -28,7 +28,7 @@ frontend/pnpm-debug.log*
 .env.local
 .env.*.local
 rhtop-server/.env
-frontend/.env
+rhtop-web/.env
 
 # ============================
 # Editores / IDEs
